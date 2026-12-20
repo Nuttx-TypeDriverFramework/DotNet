@@ -1,4 +1,7 @@
 {
   "id": "DotNet.typed-sdk",
-  "kind": "service"
+  "kind": "service",
+  "version": "1.0.0",
+  "displayName": ".NET Typed Driver SDK",
+  "description": "NativeAOT C# typed driver SDK and stateless C ABI bridge for NuttX."
 }

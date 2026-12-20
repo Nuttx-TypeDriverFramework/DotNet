@@ -1,7 +1,4 @@
 {
-  "id": "DotNet",
-  "kind": "modules",
-  "version": "1.0.0",
   "displayName": "C# NativeAOT Typed Driver SDK",
   "modules": [
     "typed-sdk"
