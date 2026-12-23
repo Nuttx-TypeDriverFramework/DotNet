@@ -2,7 +2,7 @@
 
 ## 1. Purpose & Module Positioning
 
-`modules/DotNet/typed-sdk` is an out-of-tree `service` module in package `DotNet` (`modules/DotNet/csconfig-package.json`, `version: 1.0.0`). It provides an idiomatic, NativeAOT-ready, zero-overhead C# SDK over the NuttX Typed Driver Framework without modifying any file under `nuttx/`.
+`modules/DotNet/typed-sdk` is an out-of-tree `service` module in package `DotNet` (`modules/DotNet/package.icspkg`, `version: 1.0.0`). It provides an idiomatic, NativeAOT-ready, zero-overhead C# SDK over the NuttX Typed Driver Framework without modifying any file under `nuttx/`.
 
 Core customer capabilities:
 1. **Typed Peripheral Wrappers**: Safe, ergonomic `IDisposable` C# classes covering all 26 typed peripheral families (`GPIO`, `UART`, `SPI`, `I2C`, `CAN`, `PWM`, `ADC`, `ADC_STREAM`, `DAC`, `TIMER`, `RTC`, `WDT`, `CRC`, `RNG`, `MTD`, `BLOCK`, `ETH`, `DISPLAY`, `GFX2D`, `JPEG`, `INPUT`, `USB_DEV`, `USB_SERIAL`, `USB_BULK`, `USB_MSC`, `USB_NET`).
@@ -14,9 +14,9 @@ Core customer capabilities:
 
 ```text
 modules/DotNet/
-├── csconfig-package.json            # id: "DotNet", kind: "modules", version: "1.0.0"
+├── package.icspkg                   # id: "DotNet", kind: "modules", version: "1.0.0"
 └── typed-sdk/
-    ├── module.json                  # id: "DotNet.typed-sdk", kind: "service"
+    ├── module.icsmod                # id: "DotNet.typed-sdk", kind: "service"
     ├── CSConfig.cs                  # CONFIG_DOTNET_TYPED_SDK (under TYPED_DRIVER_FRAMEWORK)
     ├── CMakeLists.txt               # 3-line nuttx_add_driver(SOURCES native/abi_bridge.c)
     ├── native/

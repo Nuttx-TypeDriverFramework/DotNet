@@ -11,7 +11,7 @@
 
 ## 快速接入
 
-1. **固件侧**：在板级/产品 `module.json` 的 `depends` 中加入 `"DotNet.typed-sdk"`，并在 CSConfig 中启用 `DOTNET_TYPED_SDK`（自动编译无状态 C 桥 `typed-sdk/native/abi_bridge.c`）。
+1. **固件侧**：在板级/产品 `module.icsmod` 的 `depends` 中加入 `"DotNet.typed-sdk"`，并在 CSConfig 中启用 `DOTNET_TYPED_SDK`（自动编译无状态 C 桥 `typed-sdk/native/abi_bridge.c`）。
 2. **C# NativeAOT 应用侧**：直接引用 `typed-sdk/dotnet/NuttX.Typed.csproj`：
    ```xml
    <ProjectReference Include="path/to/modules/DotNet/typed-sdk/dotnet/NuttX.Typed.csproj" />

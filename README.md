@@ -11,7 +11,7 @@ English | [简体中文](README.zh-CN.md)
 
 ## Quick Setup
 
-1. **Firmware module**: add `"DotNet.typed-sdk"` to your board/product `module.json` `depends` and enable `DOTNET_TYPED_SDK` in CSConfig (compiles the stateless C ABI bridge `typed-sdk/native/abi_bridge.c`).
+1. **Firmware module**: add `"DotNet.typed-sdk"` to your board/product `module.icsmod` `depends` and enable `DOTNET_TYPED_SDK` in CSConfig (compiles the stateless C ABI bridge `typed-sdk/native/abi_bridge.c`).
 2. **C# NativeAOT app**: reference `typed-sdk/dotnet/NuttX.Typed.csproj`:
    ```xml
    <ProjectReference Include="path/to/modules/DotNet/typed-sdk/dotnet/NuttX.Typed.csproj" />
